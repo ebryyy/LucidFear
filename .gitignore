@@ -22,3 +22,9 @@
 
 *.apk
 *.aab
+Build/
+Builds/
+*_Data/
+*.exe
+*.resS
+*.data
